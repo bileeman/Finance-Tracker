@@ -43,8 +43,8 @@ public class OnUpdate implements Runnable {
 
     @Override
     public void run() {
-        // Fix: Assign to the class instance field 'this.updateDialog' instead of creating a local variable duplicate
-        this.updateDialog = new JDialog(mainFrame, "Update Transaction", true); // Changed title from "Add Transaction" to "Update Transaction"
+
+        this.updateDialog = new JDialog(mainFrame, "Update Transaction", true);
         updateDialog.setLocationRelativeTo(null);
         updateDialog.setSize(400, 350);
         updateDialog.setLayout(new BorderLayout());
@@ -152,7 +152,7 @@ public class OnUpdate implements Runnable {
             return;
         }
 
-        // FIX: Pass 'transaction.getUsername()' as the second parameter to match our modified constructor structure
+
         Transaction updated = new Transaction(
                 transaction.getId(),
                 transaction.getUsername(),

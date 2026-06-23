@@ -103,7 +103,7 @@ public class TransactionDao implements ITransactionDao {
 
     @Override
     public List<Transaction> getAllTransactions() {
-        // Admin/debug only — returns everyone's data. Don't call this from per-user UI.
+        // Admin/debug only
         String sql = "SELECT * FROM transactions ORDER BY id DESC";
         List<Transaction> transactions = new ArrayList<>();
         try (Connection conn = DatabaseConnection.getConnection();
